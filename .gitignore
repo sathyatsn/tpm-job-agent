@@ -1,0 +1,13 @@
+# Python & Virtualenv
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Secrets & Local State (NEVER commit)
+.env
+data/
+reports/
+*.db
+*.log

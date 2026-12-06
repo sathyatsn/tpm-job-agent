@@ -1,0 +1,240 @@
+# Candidate Profile for Sathya Narayanan Thothathri — Technical Program Manager (TPM)
+
+candidate:
+  full_name: "Sathya Narayanan Thothathri"
+  first_name: "Sathya Narayanan"
+  last_name: "Thothathri"
+  email: "vtnarayanan98@gmail.com"
+  phone: "+91 99447 46907"
+  location: "Bengaluru, IN | Open to Relocate"
+  linkedin_url: "https://www.linkedin.com/in/sathya-narayanan-t"
+  github_url: "https://github.com/sathyatsn"
+  portfolio_url: ""
+  resume_path: "data/resume_tpm.pdf"
+  work_authorization: "Authorized to work in India; open to relocation / sponsorship"
+  requires_sponsorship: false
+  years_of_experience: 6
+  notice_period: "30 days"
+  desired_salary_usd: null
+
+target_roles:
+  include_titles:
+    - "Technical Program Manager"
+    - "Technical Program Manager II"
+    - "Senior Technical Program Manager"
+    - "Engineering Program Manager"
+    - "Platform Technical Program Manager"
+    - "Cloud Technical Program Manager"
+    - "AI Technical Program Manager"
+    - "Infrastructure Technical Program Manager"
+    - "TPM"
+  exclude_titles:
+    - "Intern"
+    - "Associate"
+    - "Assistant"
+    - "Senior Staff"
+    - "Principal"
+    - "Director"
+    - "VP"
+    - "Head of"
+    - "Partner"
+    - "Audit"
+    - "Community"
+    - "Catalog"
+    - "Marketing"
+    - "Sales"
+    - "Recruiting"
+    - "Coordinator"
+  preferred_locations:
+    - "Bengaluru"
+    - "Bangalore"
+    - "India - Remote"
+    - "Remote - India"
+    - "Remote, India"
+    - "India (Remote)"
+  strict_locations: true
+  remote_only: false
+  min_experience_years: 4
+  max_experience_years: 8
+  product_companies_only: true
+  exclude_companies:
+    - "Couchbase"
+  min_salary_usd: null
+
+skills_and_domains:
+  core_skills:
+    - "Technical Program Management"
+    - "Release Management"
+    - "SDLC"
+    - "Distributed Systems"
+    - "Cloud Platforms (AWS, GCP, Azure)"
+    - "Security & Compliance"
+    - "SLA Governance"
+    - "QE & Test Strategy"
+    - "Jenkins"
+    - "Jira"
+    - "Log Analysis"
+    - "AI-Assisted TPM Workflows (Claude, Gemini)"
+    - "RAID Logs"
+    - "Gate Reviews"
+    - "Risk/Scope Management"
+    - "Stakeholder Management"
+    - "Launch Governance"
+    - "Power BI"
+    - "Executive Dashboards"
+    - "Workflow Automation"
+    - "SQL"
+    - "Python"
+    - "Kafka"
+    - "Docker"
+    - "Agile/Scrum"
+    - "SAP ERP"
+    - "Anaplan"
+    - "APQP"
+    - "PPAP"
+    - "ADAS"
+  skill_categories:
+    Program & Release Management:
+      - "Technical Program Management"
+      - "Release Management"
+      - "SDLC Governance"
+      - "SLA Management"
+      - "RAID Logs"
+      - "Dependency & Risk Management"
+      - "Gate Reviews"
+      - "Backlog & Issue Triage"
+      - "Stakeholder Communication"
+      - "Agile/Scrum"
+    Cloud, QE & Security:
+      - "AWS"
+      - "GCP"
+      - "Azure"
+      - "Distributed Systems"
+      - "Database Systems"
+      - "Security & Compliance Frameworks"
+      - "Risk Assessments"
+      - "QE & Test Strategy"
+      - "Jenkins"
+      - "Jira"
+      - "Log Analysis"
+    AI, Automation & Data Tools:
+      - "Claude & Gemini (AI-Accelerated TPM)"
+      - "Power BI"
+      - "Executive Dashboards"
+      - "Workflow Automation"
+      - "Python"
+      - "SQL"
+      - "Kafka"
+      - "Docker"
+      - "Excel"
+    Automotive & Enterprise Systems:
+      - "Automotive OEM Programs"
+      - "ADAS"
+      - "APQP"
+      - "PPAP"
+      - "SOP Readiness"
+      - "BOM / ECR / ECO"
+      - "SAP ERP"
+      - "Anaplan"
+      - "MS Project"
+  domain_preferences:
+    - "Cloud & Database Infrastructure"
+    - "Distributed Systems"
+    - "Security & Compliance"
+    - "AI / Data Platforms"
+    - "Developer Tools"
+    - "Automotive & Connected Mobility"
+
+summary: >
+  Technical Program Manager with 5+ years of cross-functional delivery experience spanning
+  cloud database engineering and release programs at Couchbase, $14M automotive OEM/ADAS
+  portfolios, and AI/data-driven PMO automation. M.S. in Data Science (University of Michigan)
+  with hands-on strength across SDLC release governance, cloud platforms (AWS, GCP, Azure),
+  QE systems (Jenkins, Jira, log analysis), security/compliance, Python, SQL, and AI-accelerated
+  TPM workflows (Claude, Gemini).
+
+highlights:
+  - "Own planning, release governance, dependency management, and security/compliance coordination for Couchbase Engineering and Cloud programs across distributed teams."
+  - "Managed end-to-end delivery for a $14M portfolio of 6 OEM programs across Ford, GM, Tesla, and Lucid, achieving 98% on-time delivery."
+  - "Reduced PMO reporting effort by 40% by migrating 12 manual trackers into automated Power BI dashboards and workflow automation."
+
+experience:
+  - company: "Couchbase"
+    title: "Technical Program Manager II"
+    location: "Bengaluru, IN"
+    dates: "Feb 2026 – Present"
+    bullets:
+      - "Own planning, release management, and governance across multi-cycle Couchbase Engineering and Cloud programs, ensuring timely software deployments backed by rigorous testing, validation protocols, and SLA adherence across development and support teams"
+      - "Coordinate interconnected workstreams across distributed engineering, product, cloud, and QE teams—defining clear requirements and success criteria, managing cross-team dependencies through data-focused risk analysis, and escalating scope, quality, and schedule risks early"
+      - "Support engineering security and compliance initiatives across cloud infrastructure (AWS, GCP, Azure), assisting with risk assessments and compliance alignment to safeguard organizational assets and customer data"
+      - "Partner with QE engineering to evaluate test runs and support test strategy planning using Jenkins, Jira, and log analysis while maintaining timely backlog and issue triage across release cycles"
+      - "Accelerate TPM execution using modern AI tools (Claude, Gemini) for technical documentation, requirement clarification, dependency tracking, and audience-tailored executive status reporting"
+
+  - company: "Novares"
+    title: "Program Manager"
+    location: "Detroit, MI, US"
+    dates: "Aug 2023 – Jan 2026"
+    bullets:
+      - "Managed end-to-end delivery for a $14M portfolio of 6 OEM programs across Ford, GM, Tesla, and Lucid by coordinating engineering, commercial, operations, quality, and plant teams from RFQ/scope alignment through APQP, DV/PV, PPAP, SOP readiness, and shipment"
+      - "Reduced PMO reporting effort by 40% and saved 8 hours per PM per month by migrating 12 manual trackers into automated Power BI dashboards and workflow automation for milestones, risks, actions, and stakeholder dependencies"
+      - "Improved OEM on-time delivery performance to 98% across Ford and GM supplier scorecards by tightening milestone cadence, resolving cross-site dependencies, and closing launch-critical actions ahead of gate reviews"
+      - "Improved program traceability by maintaining RAID logs, action trackers, decision records, meeting notes, milestone updates, and executive-ready reporting packs for engineering, operations, quality, and plant stakeholders"
+      - "Supported ADAS programs for EVs in OEM environments by coordinating launch milestones, BOM/ECR/ECO tracking, supplier scorecards, engineering dependencies, and cross-functional issue resolution"
+      - "Protected $500K in contract revenue on a high-risk Ford program by identifying scope misalignment 6 weeks before gate review, aligning 4 stakeholder groups, and supporting commercial renegotiation within 3 weeks"
+
+  - company: "University of Michigan"
+    title: "Graduate Teaching Assistant, Computer Science"
+    location: "Dearborn, MI, US"
+    dates: "Jan 2023 – Apr 2024"
+    bullets:
+      - "Supported 150 students across Software Engineering and Database Systems, managing technical reviews, issue resolution, grading workflows, and student communication while maintaining a 4.8/5 rating"
+
+  - company: "Healthcare Technology Innovation Center"
+    title: "Project Associate"
+    location: "Chennai, India"
+    dates: "Dec 2021 – Aug 2022"
+    bullets:
+      - "Recovered $30K in annual overspend and delivered a verified 5% cost reduction in one quarter by conducting variance analysis across 3 budget lines and driving corrective actions with stakeholders"
+
+  - company: "Ladder Media"
+    title: "Operations Project Manager"
+    location: "Remote, India"
+    dates: "May 2020 – Dec 2021"
+    bullets:
+      - "Delivered 100% on-time client execution across 18 months for a 40-person team by rebuilding sprint planning, dependency tracking, escalation paths, backlog triage, and delivery governance"
+      - "Reduced turnaround time by 25% by analyzing intake funnel data, identifying a bottleneck causing 30% of delays, and redesigning triage and handoff workflows"
+      - "Improved client satisfaction from 3.2 to 4.8/5 and compressed billing cycle time from 14 days to 4 days by standardizing project closeout, invoicing, and reporting processes"
+
+projects:
+  - name: "Supply Chain Intelligence System"
+    tech_stack: "Kafka, MinIO, Docker, Streamlit, Python"
+    link_label: "GitHub"
+    bullets:
+      - "Built a real-time control-tower dashboard that ingests IoT telemetry, enriches operational signals, and surfaces shipment-level alerts for faster monitoring, exception review, and delivery response"
+
+education:
+  - school: "University of Michigan"
+    degree: "Master of Science in Data Science"
+    location: "United States"
+    dates: ""
+    leadership: "President, DCE Industry Networking & Career Growth Events"
+  - school: "Kumaraguru College of Technology"
+    degree: "Bachelor of Engineering in Electronics and Instrumentation"
+    location: "India"
+    dates: ""
+    leadership: "Captain, Ignite ’19 Brigade – Boot Camp for Freshers"
+
+certifications: []
+
+screening_answers:
+  "Why are you interested in this role?": >
+    I bring a blend of hands-on technical depth (M.S. in Data Science, Python/SQL/Kafka/Docker)
+    and proven cross-functional program leadership across Couchbase and $14M+ automotive OEM/ADAS
+    portfolios. I thrive on bringing clear execution governance, dependency resolution, and
+    automated visibility to complex engineering programs.
+  "Describe a complex technical program you led": >
+    At Novares, I led a $14M portfolio of 6 OEM programs across Ford, GM, Tesla, and Lucid—including
+    EV ADAS launches—coordinating engineering, quality, commercial, and plant teams through gate
+    reviews to achieve 98% on-time delivery while automating 12 manual trackers into Power BI
+    dashboards that cut PMO reporting effort by 40%.
+  "Are you open to relocation?": "Yes, currently based in Bengaluru, India and open to relocation."

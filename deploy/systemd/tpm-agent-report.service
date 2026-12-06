@@ -1,0 +1,10 @@
+[Unit]
+Description=TPM Job Agent Morning Report Delivery
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/tpm-job-agent
+ExecStart=%h/tpm-job-agent/.venv/bin/tpm-agent report
+StandardOutput=append:%h/tpm-job-agent/data/report.log
+StandardError=append:%h/tpm-job-agent/data/report.log

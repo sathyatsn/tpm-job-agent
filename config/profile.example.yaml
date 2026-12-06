@@ -1,0 +1,130 @@
+# Candidate Profile for Technical Program Manager (TPM) Job Search
+# Copy to config/profile.yaml and customize with your real details and resume path.
+
+candidate:
+  full_name: "Alex Rivera"
+  first_name: "Alex"
+  last_name: "Rivera"
+  email: "alex.rivera@example.com"
+  phone: "+1-555-019-2834"
+  location: "San Francisco, CA"
+  linkedin_url: "https://www.linkedin.com/in/alexrivera-tpm"
+  github_url: "https://github.com/alexrivera"
+  portfolio_url: "https://alexrivera.dev"
+  resume_path: "data/resume_tpm.pdf"
+  work_authorization: "Authorized to work in the United States without sponsorship"
+  requires_sponsorship: false
+  years_of_experience: 8
+  notice_period: "2 weeks"
+  desired_salary_usd: 195000
+
+target_roles:
+  include_titles:
+    - "Technical Program Manager"
+    - "Senior Technical Program Manager"
+    - "Staff Technical Program Manager"
+    - "Principal Technical Program Manager"
+    - "Engineering Program Manager"
+    - "Infrastructure Technical Program Manager"
+    - "AI Technical Program Manager"
+    - "Platform Technical Program Manager"
+    - "TPM"
+  exclude_titles:
+    - "Intern"
+    - "Associate"
+    - "Junior"
+    - "Coordinator"
+    - "Marketing"
+    - "Sales"
+    - "Recruiting"
+  preferred_locations:
+    - "Remote"
+    - "San Francisco"
+    - "Bay Area"
+    - "Seattle"
+    - "New York"
+  remote_only: false
+  min_salary_usd: 160000
+
+skills_and_domains:
+  core_skills:
+    - "Technical Program Management"
+    - "Cross-functional execution"
+    - "Distributed Systems"
+    - "Cloud Infrastructure"
+    - "AWS"
+    - "GCP"
+    - "Kubernetes"
+    - "CI/CD"
+    - "System Architecture"
+    - "OKRs & Roadmapping"
+    - "Risk Management"
+    - "Agile / Scrum / SAFe"
+    - "SQL"
+    - "Python"
+    - "API Design"
+    - "Observability"
+    - "Security & Compliance"
+  domain_preferences:
+    - "Cloud & Infrastructure"
+    - "AI / ML Platform"
+    - "Developer Tools"
+    - "Fintech"
+    - "Distributed Systems"
+
+summary: >
+  Results-driven Senior Technical Program Manager with 8+ years leading complex,
+  multi-quarter engineering initiatives across cloud infrastructure, distributed systems,
+  and AI/ML platforms. Proven track record aligning 50+ engineers across product,
+  architecture, SRE, and security teams to deliver high-reliability launches on schedule.
+
+highlights:
+  - "Led multi-region cloud migration across 40+ microservices, reducing p99 latency by 35% and saving $2.4M annually."
+  - "Delivered organization-wide CI/CD & release reliability program cutting deployment rollback rates by 60%."
+  - "Drove cross-org LLM inference platform launch from architecture review to GA for 10M+ daily active users."
+
+experience:
+  - company: "CloudScale Systems"
+    title: "Senior Technical Program Manager, Platform & AI Infrastructure"
+    location: "San Francisco, CA"
+    dates: "2022 – Present"
+    bullets:
+      - "Drove cross-org LLM inference platform launch from system architecture review to GA for 10M+ daily active users across 6 engineering teams."
+      - "Led multi-region AWS and Kubernetes cloud migration across 40+ microservices, reducing p99 latency by 35% and saving $2.4M annually."
+      - "Established quarterly OKRs, dependency tracking, and executive risk reviews across 50+ engineers, SRE, product, and security teams."
+      - "Delivered organization-wide CI/CD and observability reliability program, cutting production deployment rollback rates by 60%."
+  - company: "FinEdge Technologies"
+    title: "Technical Program Manager, Core Payments & Cloud"
+    location: "Seattle, WA"
+    dates: "2019 – 2022"
+    bullets:
+      - "Owned end-to-end delivery of real-time distributed payments API platform processing $4B+ in annual transaction volume at 99.99% availability."
+      - "Partnered with security & compliance engineering to achieve SOC 2 Type II and PCI-DSS certification 6 weeks ahead of audit deadline."
+      - "Built SQL and Python program health dashboards tracking milestone burn-down, incident MTTR, and release velocity across 8 squads."
+  - company: "DataCore Labs"
+    title: "Software Engineer → Engineering Program Manager"
+    location: "Seattle, WA"
+    dates: "2017 – 2019"
+    bullets:
+      - "Transitioned from backend Python/GCP services engineer to leading cross-functional Agile/Scrum delivery for data pipeline infrastructure."
+      - "Coordinated deprecation of legacy monolith into containerized microservices with zero customer-facing downtime."
+
+education:
+  - school: "University of Washington"
+    degree: "B.S. in Computer Science"
+    dates: "2013 – 2017"
+
+certifications:
+  - "AWS Certified Solutions Architect – Associate"
+  - "PMP (Project Management Professional)"
+
+screening_answers:
+  "Why are you interested in this role?": >
+    I am excited by the opportunity to bring structured technical execution, architectural
+    alignment, and cross-functional clarity to high-impact engineering programs at your company.
+  "Describe a complex technical program you led": >
+    I led a 9-month multi-region cloud infrastructure migration spanning 6 engineering teams
+    and 40+ microservices. By establishing clear milestones, dependency tracking, and automated
+    readiness gates, we completed zero-downtime cutover 2 weeks ahead of schedule.
+  "Are you legally authorized to work in the United States?": "Yes"
+  "Will you now or in the future require sponsorship for employment visa status?": "No"

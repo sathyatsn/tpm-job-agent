@@ -1,0 +1,10 @@
+[Unit]
+Description=TPM Overnight Job Application Agent
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/tpm-job-agent
+ExecStart=%h/tpm-job-agent/.venv/bin/tpm-agent run --live
+StandardOutput=append:%h/tpm-job-agent/data/overnight.log
+StandardError=append:%h/tpm-job-agent/data/overnight.log

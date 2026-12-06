@@ -1,0 +1,196 @@
+# Job Sources & Target Bengaluru Product-Based Companies for Technical Program Manager (TPM)
+# All ATS boards below are verified product-based engineering companies with active Bengaluru hubs.
+
+search_queries:
+  - "Technical Program Manager"
+  - "Senior Technical Program Manager"
+  - "Engineering Program Manager"
+  - "Program Manager"
+
+# 1. Public ATS Boards — Verified Product-Based Companies Hiring in Bengaluru (32 Greenhouse + 8 Lever + 4 Ashby)
+greenhouse_boards:
+  - company: "Okta"
+    board_token: "okta"
+  - company: "Zscaler"
+    board_token: "zscaler"
+  - company: "MongoDB"
+    board_token: "mongodb"
+  - company: "Elastic"
+    board_token: "elastic"
+  - company: "Datadog"
+    board_token: "datadog"
+  - company: "GitLab"
+    board_token: "gitlab"
+  - company: "Glean"
+    board_token: "gleanwork"
+  - company: "Celonis"
+    board_token: "celonis"
+  - company: "Netskope"
+    board_token: "netskope"
+  - company: "Rubrik"
+    board_token: "rubrik"
+  - company: "Databricks"
+    board_token: "databricks"
+  - company: "Stripe"
+    board_token: "stripe"
+  - company: "Cloudflare"
+    board_token: "cloudflare"
+  - company: "InMobi"
+    board_token: "inmobi"
+  - company: "Coupang"
+    board_token: "coupang"
+  - company: "Toast"
+    board_token: "toast"
+  - company: "Groww"
+    board_token: "groww"
+  - company: "JFrog"
+    board_token: "jfrog"
+  - company: "Apollo.io"
+    board_token: "apolloio"
+  - company: "Samsara"
+    board_token: "samsara"
+  - company: "Mixpanel"
+    board_token: "mixpanel"
+  - company: "Figma"
+    board_token: "figma"
+  - company: "New Relic"
+    board_token: "newrelic"
+  - company: "Sumo Logic"
+    board_token: "sumologic"
+  - company: "C3.ai"
+    board_token: "c3iot"
+  - company: "Starburst"
+    board_token: "starburst"
+  - company: "Fastly"
+    board_token: "fastly"
+  - company: "Postman"
+    board_token: "postman"
+  - company: "Razorpay"
+    board_token: "razorpaysoftwareprivatelimited"
+  - company: "Airbnb"
+    board_token: "airbnb"
+  - company: "Coinbase"
+    board_token: "coinbase"
+  - company: "PhonePe"
+    board_token: "phonepe"
+
+lever_boards:
+  - company: "Meesho"
+    site: "meesho"
+  - company: "Hevo Data"
+    site: "hevodata"
+  - company: "Zeta"
+    site: "zeta"
+  - company: "Paytm"
+    site: "paytm"
+  - company: "CRED"
+    site: "cred"
+  - company: "Coupa"
+    site: "coupa"
+  - company: "Atlassian"
+    site: "atlassian"
+  - company: "Spotify"
+    site: "spotify"
+
+ashby_boards:
+  - company: "OpenAI"
+    board_name: "openai"
+  - company: "Temporal"
+    board_name: "temporal"
+  - company: "Confluent"
+    board_name: "confluent"
+  - company: "Notion"
+    board_name: "notion"
+
+# 2. Specific Product-Based Company Career Websites (Bengaluru-filtered)
+company_websites:
+  - company: "Rippling"
+    url: "https://www.rippling.com/careers/open-roles?location=Bengaluru"
+    enabled: true
+  - company: "BrowserStack"
+    url: "https://www.browserstack.com/careers/jobs?location=Bengaluru"
+    enabled: true
+  - company: "CrowdStrike"
+    url: "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"
+    enabled: true
+  - company: "Freshworks"
+    url: "https://www.freshworks.com/company/careers/open-positions/?location=Bengaluru"
+    enabled: true
+  - company: "Swiggy"
+    url: "https://careers.swiggy.com/#/careers"
+    enabled: true
+  - company: "Intuit"
+    url: "https://jobs.intuit.com/search-jobs/Technical%20Program%20Manager/Bengaluru%2C%20Karnataka"
+    enabled: true
+  - company: "Cisco"
+    url: "https://jobs.cisco.com/jobs/SearchJobs/Technical%20Program%20Manager?21178=%5B207928%5D"
+    enabled: true
+  - company: "Uber"
+    url: "https://www.uber.com/us/en/careers/list/?query=Technical%20Program%20Manager&location=IND-Karnataka-Bangalore"
+    enabled: true
+  - company: "Flipkart"
+    url: "https://www.flipkartcareers.com/#!/joblist"
+    enabled: true
+  - company: "Google"
+    url: "https://www.google.com/about/careers/applications/jobs/results/?q=Technical%20Program%20Manager&location=Bengaluru%2C%20India"
+    enabled: true
+  - company: "Meta"
+    url: "https://www.metacareers.com/jobs?q=Technical%20Program%20Manager&offices[0]=Bangalore%2C%20India"
+    enabled: true
+  - company: "Amazon"
+    url: "https://www.amazon.jobs/en/search?base_query=Technical+Program+Manager&loc_query=Bengaluru%2C+Karnataka%2C+India"
+    enabled: true
+  - company: "Microsoft"
+    url: "https://jobs.careers.microsoft.com/global/en/search?q=Technical%20Program%20Manager&lc=Bengaluru%2C%20Karnataka%2C%20India"
+    enabled: true
+  - company: "Apple"
+    url: "https://jobs.apple.com/en-in/search?search=Technical+Program+Manager&location=bengaluru-BGL"
+    enabled: true
+  - company: "NVIDIA"
+    url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+    enabled: true
+
+# 3. Job Aggregators & RSS Feeds
+aggregators:
+  remotive:
+    enabled: true
+  adzuna:
+    enabled: false # Set true once ADZUNA_APP_ID & ADZUNA_APP_KEY are in .env
+    country: "in"
+  rss_feeds:
+    - name: "WeWorkRemotely Management"
+      url: "https://weworkremotely.com/categories/remote-management-and-finance-jobs.rss"
+      enabled: true
+
+# 4. Major Job Portals (Playwright browser automation; Bengaluru-filtered)
+portals:
+  linkedin:
+    enabled: true
+    easy_apply_only: true
+    location: "Bengaluru, Karnataka, India"
+    max_results_per_query: 15
+  indeed:
+    enabled: true
+    location: "Bengaluru, Karnataka"
+    max_results_per_query: 15
+  glassdoor:
+    enabled: true
+    location: "Bengaluru, India"
+    max_results_per_query: 10
+  wellfound:
+    enabled: true
+    location: "Bengaluru"
+    max_results_per_query: 15
+  yc_work_at_a_startup:
+    enabled: true
+    location: "Bengaluru"
+    max_results_per_query: 15
+
+# Application Safety & Pacing Guardrails
+guardrails:
+  max_applications_per_night: 15
+  min_match_score: 65
+  delay_between_applications_seconds: [8, 20]
+  never_reapply_same_company_days: 30
+  flag_on_captcha_or_bot_check: true
+  flag_on_unknown_required_questions: true

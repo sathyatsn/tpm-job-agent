@@ -1,0 +1,60 @@
+name: Overnight TPM Job Agent
+
+on:
+  schedule:
+    # 19:30 UTC = 1:00 AM IST (Bengaluru) | 22:30 UTC = 4:00 AM IST | 00:30 UTC = 6:00 AM IST
+    - cron: "30 19 * * *"
+    - cron: "30 22 * * *"
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+    inputs:
+      live:
+        description: "Submit real applications (false = dry-run)"
+        required: false
+        default: "false"
+
+jobs:
+  overnight-apply-and-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -e .
+          playwright install chromium
+
+      - name: Restore SQLite application history
+        uses: actions/cache@v4
+        with:
+          path: data/tpm_agent.db
+          key: tpm-agent-db-${{ github.run_id }}
+          restore-keys: |
+            tpm-agent-db-
+
+      - name: Run overnight agent and send morning report
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ github.event.inputs.live }}" = "true" ]; then
+            tpm-agent run --live --send-report
+          else
+            tpm-agent run --send-report
+          fi
+
+      - name: Upload morning report artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: morning-report-${{ github.run_number }}
+          path: reports/

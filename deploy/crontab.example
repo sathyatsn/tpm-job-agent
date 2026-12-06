@@ -1,0 +1,13 @@
+# Example crontab for overnight TPM applications + morning digest report
+# Edit with: crontab -e
+# Adjust paths to match where you installed tpm-job-agent
+
+SHELL=/bin/bash
+PATH=/usr/local/bin:/usr/bin:/bin
+
+# 1:00 AM daily: discover, score, tailor, and apply overnight
+# (Remove --live to keep in dry-run mode until you verify your profile & targets)
+0 1 * * * cd /path/to/tpm-job-agent && .venv/bin/tpm-agent run --live >> data/overnight.log 2>&1
+
+# 7:30 AM daily: generate and send the morning report via Email / Slack / Discord / Telegram
+30 7 * * * cd /path/to/tpm-job-agent && .venv/bin/tpm-agent report >> data/report.log 2>&1
